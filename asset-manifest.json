@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/favourite-student-list/static/css/main.51968a1f.css",
-    "main.js": "/favourite-student-list/static/js/main.26bd6544.js",
-    "static/js/453.dafd9521.chunk.js": "/favourite-student-list/static/js/453.dafd9521.chunk.js",
-    "index.html": "/favourite-student-list/index.html",
-    "main.51968a1f.css.map": "/favourite-student-list/static/css/main.51968a1f.css.map",
-    "main.26bd6544.js.map": "/favourite-student-list/static/js/main.26bd6544.js.map",
-    "453.dafd9521.chunk.js.map": "/favourite-student-list/static/js/453.dafd9521.chunk.js.map"
+    "main.css": "/Favourite-student-list/static/css/main.51968a1f.css",
+    "main.js": "/Favourite-student-list/static/js/main.ad68485d.js",
+    "static/js/453.dafd9521.chunk.js": "/Favourite-student-list/static/js/453.dafd9521.chunk.js",
+    "index.html": "/Favourite-student-list/index.html",
+    "main.51968a1f.css.map": "/Favourite-student-list/static/css/main.51968a1f.css.map",
+    "main.ad68485d.js.map": "/Favourite-student-list/static/js/main.ad68485d.js.map",
+    "453.dafd9521.chunk.js.map": "/Favourite-student-list/static/js/453.dafd9521.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.51968a1f.css",
-    "static/js/main.26bd6544.js"
+    "static/js/main.ad68485d.js"
   ]
 }
